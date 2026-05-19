@@ -1,0 +1,17 @@
+# Sample SMILES file for testing
+
+CCO
+c1ccccc1
+O
+CC(=O)O
+CCN
+c1ccncc1
+Cn1cnc2n(C)c(=O)n(C)c(=O)c12
+
+# invalid entries for testing error handling
+ABC
+123
+
+# blank line below
+
+CCOCC
